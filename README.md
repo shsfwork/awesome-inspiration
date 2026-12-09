@@ -238,6 +238,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [STEEP](https://www.steep.design/) - Creative story design examples.
 - [Adfolio](https://www.adfolio.design/) - Social ads for design and copy inspiration.
+- [Facebook Image Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview a static Facebook feed ad with your own image and copy, then export a PNG without an account.
 - [Love The Work More](https://lovetheworkmore.com/) - A collection of award-winning advertising campaigns.
 
 ## Email
