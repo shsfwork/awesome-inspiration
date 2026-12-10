@@ -202,6 +202,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Fomrix GLB Viewer](https://fomrix.com/glb-viewer) - Free browser-based GLB viewer for inspecting web 3D assets, mesh geometry, materials and textures locally; no account or generation credits are needed for viewing.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server to search and post them.
 
+- [SketchTo](https://www.sketchto.com/) - Bidirectional AI sketch studio at sketchto.com: turns photos into pencil, charcoal, ink, comic or watercolor sketches, and turns drawings back into photorealistic images — runs in the browser, free trial credits.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
