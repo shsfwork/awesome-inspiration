@@ -180,6 +180,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Refto Explore](https://refto.one/explore) - A free, hand-curated gallery of real websites, each with full-page screenshots and version history, page sections and a DESIGN.md file describing its colours, type and components.
 - [Linger](https://withlinger.com/) - Organize design references and screenshots with notes, source links, and project canvases in a local macOS library.
 - [Kite](https://kite.new) - A design canvas you share with AI agents, where Claude, Cursor or Codex create editable frames, text and components next to your team.
+- [FrameSprite](https://www.framesprite.com/) - Free browser-based 2D sprite studio with sprite sheet slicer/packer, 2D tilemap builder, and AI sprite generation tools.
 
 ## Development
 
