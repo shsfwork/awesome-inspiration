@@ -204,6 +204,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [LogBrew](https://logbrew.co/) - Application monitoring for web and mobile apps that groups errors and links each one to its logs and trace. AI assistants read the same errors through its remote MCP server. Generous free tier, no card needed.
 - [Tattoo Stencil Online](https://tattoostencilonline.com/) - Free browser-based photo-to-stencil converter, virtual skin try-on, and 1:1 thermal PDF studio. Local image processing and single-page PNG/PDF exports run on-device with no uploads or account needed; optional AI stencil extraction uses credits.
 
+- [SketchTo](https://www.sketchto.com/) - Bidirectional AI sketch studio at sketchto.com: turns photos into pencil, charcoal, ink, comic or watercolor sketches, and turns drawings back into photorealistic images — runs in the browser, free trial credits.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
