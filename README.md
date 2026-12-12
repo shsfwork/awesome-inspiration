@@ -202,6 +202,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Fomrix GLB Viewer](https://fomrix.com/glb-viewer) - Free browser-based GLB viewer for inspecting web 3D assets, mesh geometry, materials and textures locally; no account or generation credits are needed for viewing.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server to search and post them.
 - [LogBrew](https://logbrew.co/) - Application monitoring for web and mobile apps that groups errors and links each one to its logs and trace. AI assistants read the same errors through its remote MCP server. Generous free tier, no card needed.
+- [Tattoo Stencil Online](https://tattoostencilonline.com/) - Free browser-based photo-to-stencil converter, virtual skin try-on, and 1:1 thermal PDF studio. Local image processing and single-page PNG/PDF exports run on-device with no uploads or account needed; optional AI stencil extraction uses credits.
 
 ## Interface
 
@@ -328,6 +329,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [next-saas-starter](https://github.com/leerob/next-saas-starter) - Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 - [Saas-Kit-prisma](https://github.com/Saas-Starter-Kit/Saas-Kit-prisma) - A template for building Software-as-Service (SAAS) apps with Reactjs, Nextjs, Prisma and OpenAI integration
+- [UKD Store free templates](https://store.usmankhairdin.com/collections/free-templates/) - Free MIT HTML, CSS and JavaScript website templates for real estate, medical, travel, solar, automotive, photography, education, bookkeeping and SaaS, each with a live demo and its source on GitHub.
 
 ## Background
 
