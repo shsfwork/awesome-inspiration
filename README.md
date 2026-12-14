@@ -206,6 +206,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [SketchTo](https://www.sketchto.com/) - Bidirectional AI sketch studio at sketchto.com: turns photos into pencil, charcoal, ink, comic or watercolor sketches, and turns drawings back into photorealistic images — runs in the browser, free trial credits.
 
+- [File For Freelance](https://freedl.pages.dev/) - Free downloads of freeware, source code, design elements and templates.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
