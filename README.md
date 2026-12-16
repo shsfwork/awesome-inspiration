@@ -248,6 +248,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Adfolio](https://www.adfolio.design/) - Social ads for design and copy inspiration.
 - [Facebook Image Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - Preview a static Facebook feed ad with your own image and copy, then export a PNG without an account.
 - [Love The Work More](https://lovetheworkmore.com/) - A collection of award-winning advertising campaigns.
+- [Adspy (adspy.sh)](https://www.adspy.sh/) - Ad research in your AI assistant (MCP): search brands' public Meta and Google ads and read their hooks and formats, with counts and dates, never spend or ROAS.
 
 ## Email
 
