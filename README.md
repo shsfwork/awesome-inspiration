@@ -261,6 +261,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [EYECANDY](https://eyecannndy.com/) - Showcases captivating motion graphics and animations.
 - [iArt](https://www.iart.ai/) - Create motion graphics from a text prompt, refine them in chat, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [Launch Gallery](https://launchgallery.video/) - The best startup launch videos, hand-picked in one place. 600+ launch films from tech companies, filterable by tag.
+- [Magic Hour](https://magichour.ai) - Browser-based AI video, image, and audio creation platform for creators and teams (image-to-video, lip sync, AI video editor, plus REST API and SDKs). Free daily credits to start.
 
 ## Data Visualisation
 
