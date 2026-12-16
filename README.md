@@ -206,6 +206,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [SketchTo](https://www.sketchto.com/) - Bidirectional AI sketch studio at sketchto.com: turns photos into pencil, charcoal, ink, comic or watercolor sketches, and turns drawings back into photorealistic images — runs in the browser, free trial credits.
 
+- [File For Freelance](https://freedl.pages.dev/) - Free downloads of freeware, source code, design elements and templates.
 - [Depth Map AI](https://depthmapai.com) - depthmapai.com generates steerable 16-bit depth maps and 3D surface normal maps from any photo for laser engraving, CNC relief, and 3D modeling; free to try with one-off credit packs, no subscription.
 
 ## Interface
