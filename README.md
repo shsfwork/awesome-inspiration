@@ -183,6 +183,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Kite](https://kite.new) - A design canvas you share with AI agents, where Claude, Cursor or Codex create editable frames, text and components next to your team.
 - [Everyone's Design](https://everyonesdesign.pages.dev/) - A free, searchable archive of 76 brand design systems with colour, typography, component and radius tokens, published as CSS custom properties and DTCG JSON in English, Korean and Japanese. No sign-up, and every brand can be downloaded as tokens or installed as a shadcn/ui theme.
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design editor for macOS, Windows and Linux, written in Rust with a GPU canvas. It opens and writes .fig files on your own disk, and your own coding agent CLI (Claude Code, Codex or Gemini CLI) can edit the open file from an Agents panel. Source-available (PolyForm Shield), and Studio itself needs no API key.
+- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (GNU AGPL-3.0) browser 2D/3D architectural floor plan CAD studio with AI sketch/PDF tracing, real-time Three.js cutaway, and layered AutoCAD .DXF, scaled .PDF, .OBJ, and 3D-printable .STL export. No sign-up required to draft.
 
 ## Development
 
