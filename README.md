@@ -182,6 +182,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Linger](https://withlinger.com/) - Organize design references and screenshots with notes, source links, and project canvases in a local macOS library.
 - [Kite](https://kite.new) - A design canvas you share with AI agents, where Claude, Cursor or Codex create editable frames, text and components next to your team.
 - [Everyone's Design](https://everyonesdesign.pages.dev/) - A free, searchable archive of 76 brand design systems with colour, typography, component and radius tokens, published as CSS custom properties and DTCG JSON in English, Korean and Japanese. No sign-up, and every brand can be downloaded as tokens or installed as a shadcn/ui theme.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design editor for macOS, Windows and Linux, written in Rust with a GPU canvas. It opens and writes .fig files on your own disk, and your own coding agent CLI (Claude Code, Codex or Gemini CLI) can edit the open file from an Agents panel. Source-available (PolyForm Shield), and Studio itself needs no API key.
 
 ## Development
 
