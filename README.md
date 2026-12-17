@@ -211,6 +211,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [File For Freelance](https://freedl.pages.dev/) - Free downloads of freeware, source code, design elements and templates.
 - [Depth Map AI](https://depthmapai.com) - depthmapai.com generates steerable 16-bit depth maps and 3D surface normal maps from any photo for laser engraving, CNC relief, and 3D modeling; free to try with one-off credit packs, no subscription.
 
+- [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
