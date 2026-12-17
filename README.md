@@ -333,6 +333,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 ## Marketing
 
 - [Marketing Examples](https://marketingexamples.com/) - 150+ short, sweet, practical examples
+- [FairValid](https://fairvalid.com/) - Check supplied email addresses through a web workspace or API, with an account and 300 monthly free credits shared with FairMatch before paid additional use.
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with subreddit rule pre-checks, logged-out visibility verification, free live brand diagnostics, and an OpenAPI 3.1 REST API.
 
 ## Boilerplate
