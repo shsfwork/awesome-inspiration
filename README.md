@@ -275,6 +275,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 ## Graphic Design
 
 - [AIGA Eye on Design](https://eyeondesign.aiga.org/) - Trends and insights from the world of graphic design.
+- [WarpImage](https://warpimage.com/text-warper) - Free browser-based text, image, and SVG warper with 15 warp presets (arc, arch, circle, wave, flag, perspective), draggable bicubic mesh, and cut-ready SVG/transparent PNG export — runs locally, no signup needed.
 
 ## Branding
 
