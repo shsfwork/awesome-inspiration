@@ -213,6 +213,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Depth Map AI](https://depthmapai.com) - depthmapai.com generates steerable 16-bit depth maps and 3D surface normal maps from any photo for laser engraving, CNC relief, and 3D modeling; free to try with one-off credit packs, no subscription.
 
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
+- [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
 
 ## Interface
 
