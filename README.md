@@ -97,6 +97,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [uilabs](https://www.uilabs.dev/) - Small laboratory of fine UI. Website and components designed and built by mrncst.
 - [qodesign-free](https://teodoravadani.github.io/qodesign-free/) - Free MIT animated React components and the live Orbit and Ledger dashboards, with source you can copy in through the shadcn CLI.
 - [ReUI](https://reui.io/?utm_source=github&utm_medium=community&utm_campaign=reui-nov26) - Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
+- [Gelatin UI](https://gelatinui.com/) - Try React components and blocks in live previews, then add their source to a shadcn project.
 
 ## Web
 
