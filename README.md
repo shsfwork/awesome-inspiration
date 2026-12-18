@@ -75,6 +75,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [SaaS Shots](https://typefully.com/saasshots) - Hand-picked design patterns from real SaaS products.
 - [Saaspo](https://saaspo.com/) - A curated collection of the best SaaS websites on the web.
 - [BestSaaSWebDesigns](https://bestsaaswebdesigns.com/) - A curated collection of the best SaaS website designs, with the tech stack and color palette behind every one.
+- [EarlyLore](https://earlylore.com/design) - Browse desktop and mobile landing page screenshots by product category, visual style and hero layout.
 
 ## UI & UX
 
