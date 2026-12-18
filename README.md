@@ -340,6 +340,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [Marketing Examples](https://marketingexamples.com/) - 150+ short, sweet, practical examples
 - [FairValid](https://fairvalid.com/) - Check supplied email addresses through a web workspace or API, with an account and 300 monthly free credits shared with FairMatch before paid additional use.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyze connected marketing data through questions, compare campaign performance, build charts, and schedule reports.
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with subreddit rule pre-checks, logged-out visibility verification, free live brand diagnostics, and an OpenAPI 3.1 REST API.
 - [SpokesX](https://www.spokesx.com/) - AI video creation and marketing workspace for organizing brand profiles and reusable AIGC spokesperson actors, generating actor-led and prompt-based short-form videos with upfront credit quotes and pre-publish review, plus five free no-login browser planning tools at spokesx.com/tools (paid plans from $49/month).
 
