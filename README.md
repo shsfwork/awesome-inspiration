@@ -286,6 +286,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [AIGA Eye on Design](https://eyeondesign.aiga.org/) - Trends and insights from the world of graphic design.
 - [WarpImage](https://warpimage.com/text-warper) - Free browser-based text, image, and SVG warper with 15 warp presets (arc, arch, circle, wave, flag, perspective), draggable bicubic mesh, and cut-ready SVG/transparent PNG export — runs locally, no signup needed.
 
+- [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app in the browser, no account, no AI, saves locally.
+
 ## Branding
 
 - [Rebrand](https://www.rebrand.gallery/) - Explore the best new design systems, visual identity introductions and rebrand videos.
