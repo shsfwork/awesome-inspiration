@@ -139,6 +139,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [Dark Design](https://www.dark.design/) - The best hand-picked dark themed websites on the internet. From designers for designers. Curated with love
 - [Dark Mode Design](https://www.darkmodedesign.com/) - Dark Mode Design is a showcase of beautifully designed and inspiring dark mode websites. Dim the lights, lower your screen brightness, and enjoy.
+- [TheFaceRatio](https://thefaceratio.com/) - Dark-atelier browser-local 478-landmark facial harmony, golden ratio, and 12-season OKLab color analysis studio.
 
 ## Navbar
 
