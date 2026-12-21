@@ -272,6 +272,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [Magic Hour](https://magichour.ai) - Browser-based AI video, image, and audio creation platform for creators and teams (image-to-video, lip sync, AI video editor, plus REST API and SDKs). Free daily credits to start.
 - [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animation techniques to browse and try, each with a live demo, a few plain settings and a ready prompt for an AI assistant.
 - [Motion Palette](https://motionsites.tech/) - Animated website and landing page samples to watch running, each with the prompt used to build it with Claude Code and Codex (most prompts free, some paid).
+- [Everygen Prompt Library](https://everygen.ai/prompt-library) - AI video and image prompts, each video prompt shown with the clip it made.
 
 ## Data Visualisation
 
