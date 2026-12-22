@@ -360,3 +360,4 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [Gradient Background](https://cssgradient.io/gradient-backgrounds/) - With 1000+ gradients, it's easy to find the 👌 color!
 - [bg ibelick](https://bg.ibelick.com/) - Collection of modern, background snippets
+- [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) - Animated clouds and lightning for website backgrounds. The animation requires WebGPU.
