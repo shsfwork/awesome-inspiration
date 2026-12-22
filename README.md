@@ -217,6 +217,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
+- [cv.cm](https://cv.cm/en/) - Free online tools and a cloud clipboard: share text, images or files with one short link, then convert, compress and crop images, edit PDFs, format JSON, test regex and check color contrast. No account needed.
 
 ## Interface
 
