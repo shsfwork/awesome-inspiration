@@ -218,6 +218,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
 
+- [PicBrisk](https://picbrisk.com) - Free browser AI photo editor at picbrisk.com: crop, annotate and blur photos without an account, or describe a change and AI applies it to your photo; new accounts get 4 free AI credits and paid top-ups are one-time credit packs with no subscription.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
