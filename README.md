@@ -217,6 +217,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
+- [BrewPage](https://brewpage.app) - Free hosting for HTML prototypes and small static sites: paste a page or upload a ZIP, get a link, no account needed. A published page can also collect feedback, votes or files from the people you send it to. Pages expire; you choose how long they stay, up to a limit.
 
 ## Interface
 
