@@ -302,6 +302,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [Looka](https://looka.com/blog/color-combinations/) - 60 Stunning Color Combinations to Elevate Your Next Project
 - [Nutilz Color Picker](https://nutilz.com/color-picker) - Free browser-based color picker that converts HEX, RGB, and HSL instantly, generates a five-color complementary palette, and outputs a ready-to-paste CSS variable. No upload, no signup.
+- [Logo Color Contrast Checker](https://z-ax.com/logomaker/logo-contrast-checker/) - Free browser-based checker for logo and slogan colors: enter two HEX values to get the WCAG contrast ratio with AA and AAA pass or fail for small and large text. No signup.
 
 ## Newsletter
 
