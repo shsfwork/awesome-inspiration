@@ -288,6 +288,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 ## Branding
 
+- [DESIGN:OS Brand](https://jangtrinh.github.io/design-os-brand/) - Free brand identity and packaging kit: a command line tool and the es-brand-identity skill your AI agent uses to take a brand brief to a logo, a label and a box, with measured checks for print, Vietnamese type and Vietnamese food labels, plus two complete example brand sets. Source-available (PolyForm Shield 1.0.0), and nothing is sold.
 - [Rebrand](https://www.rebrand.gallery/) - Explore the best new design systems, visual identity introductions and rebrand videos.
 
 ## Poster
