@@ -217,6 +217,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
+- [ChatGPT HTML Preview](https://getramenai.com/chatgpt-html-preview/) - Paste the web page or small app that ChatGPT, Claude or Gemini wrote and run it at once, at computer or phone width. Free, works in the browser, no account.
 
 ## Interface
 
