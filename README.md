@@ -217,6 +217,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
+- [E-Labs Last Frame Extractor](https://www.elabsai.com/tools/last-frame-extractor/) - Free browser tool that saves the exact last frame of a video as a full-size PNG, to use as the start image of the next AI video clip. The video stays on your device; no account needed.
 
 ## Interface
 
