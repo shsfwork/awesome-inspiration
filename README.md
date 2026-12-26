@@ -218,6 +218,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [EditImageText](https://editimagetext.org) - AI editor at editimagetext.org that changes text in screenshots, posters, menus and product photos while keeping the original font, lighting and aspect ratio, with 2 free credits on Google sign-in and one-time credit packs instead of a subscription.
 - [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white and vintage photos; free account includes 3 photos a day without a watermark.
 
+- [Animate Drawings](https://animatedrawings.app) - animatedrawings.app turns a photo of a crayon, pencil or watercolor drawing into a 5-second 720p square MP4 video with six motion presets (Auto, Dance, Wave, Walk, Fly, Jump) in the browser, using one-time credit packs instead of a subscription.
+
 ## Interface
 
 - [Auto Interfaces](https://www.autointerfaces.com/) - Auto Interfaces is the best collection of modern vehicle infotainment system designs, interactions and screens.
