@@ -206,6 +206,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [CurlShot](https://curlshot.com/) - Free online tool to screenshot any web page at desktop, phone or tablet sizes, as an image or PDF, with no account needed. Also available as an API.
 
 - [Fomrix GLB Viewer](https://fomrix.com/glb-viewer) - Free browser-based GLB viewer for inspecting web 3D assets, mesh geometry, materials and textures locally; no account or generation credits are needed for viewing.
+- [STLWorkbench](https://stlworkbench.com) - Free browser-local 3D STL/3MF viewer, non-manifold mesh repair, dowel-pin bed-fit splitter & converter (3MF/GLB/G-code to STL, STL to 1:1 mm SVG) for Mac/Linux/Windows. Zero cloud upload, no login, no watermarks.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server to search and post them.
 - [LogBrew](https://logbrew.co/) - Application monitoring for web and mobile apps that groups errors and links each one to its logs and trace. AI assistants read the same errors through its remote MCP server. Generous free tier, no card needed.
 - [Tattoo Stencil Online](https://tattoostencilonline.com/) - Free browser-based photo-to-stencil converter, virtual skin try-on, and 1:1 thermal PDF studio. Local image processing and single-page PNG/PDF exports run on-device with no uploads or account needed; optional AI stencil extraction uses credits.
