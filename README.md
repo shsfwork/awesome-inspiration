@@ -289,6 +289,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 ## Branding
 
 - [Rebrand](https://www.rebrand.gallery/) - Explore the best new design systems, visual identity introductions and rebrand videos.
+- [Moodboard.art Brand Studio](https://moodboard.art/templates/brand-moodboard) - Assemble two visual identity proposals from photography, type samples and HEX colors for client review.
 
 ## Poster
 
