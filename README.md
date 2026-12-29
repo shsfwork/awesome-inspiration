@@ -360,3 +360,4 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [Gradient Background](https://cssgradient.io/gradient-backgrounds/) - With 1000+ gradients, it's easy to find the 👌 color!
 - [bg ibelick](https://bg.ibelick.com/) - Collection of modern, background snippets
+- [Recall Wallpaper Contrast Preview](https://launcher.charsi.cc/guides/wallpaper-contrast) - See how a phone wallpaper looks behind a clock and app labels. Compare light and dark overlays on a sample landscape or a local photo.
