@@ -285,6 +285,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 
 - [AIGA Eye on Design](https://eyeondesign.aiga.org/) - Trends and insights from the world of graphic design.
 - [WarpImage](https://warpimage.com/text-warper) - Free browser-based text, image, and SVG warper with 15 warp presets (arc, arch, circle, wave, flag, perspective), draggable bicubic mesh, and cut-ready SVG/transparent PNG export — runs locally, no signup needed.
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) - Compose two photos into a branded PNG casting board for free without an account; separate AI video generation is paid.
 
 ## Branding
 
