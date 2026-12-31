@@ -355,6 +355,8 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 - [next-saas-starter](https://github.com/leerob/next-saas-starter) - Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 - [Saas-Kit-prisma](https://github.com/Saas-Starter-Kit/Saas-Kit-prisma) - A template for building Software-as-Service (SAAS) apps with Reactjs, Nextjs, Prisma and OpenAI integration
 - [UKD Store free templates](https://store.usmankhairdin.com/collections/free-templates/) - Free MIT HTML, CSS and JavaScript website templates for real estate, medical, travel, solar, automotive, photography, education, bookkeeping and SaaS, each with a live demo and its source on GitHub.
+- [Panelo Lite](https://github.com/powerphp-net/panelo-lite) - Free MIT admin dashboard template built with Tailwind CSS v4, with 12 HTML pages, dark mode and a live demo.
+- [CloudTail Lite](https://github.com/powerphp-net/cloudtail-lite) - Free MIT website template for web hosting companies, built with Tailwind CSS v4, with 9 HTML pages and a live demo.
 
 ## Background
 
