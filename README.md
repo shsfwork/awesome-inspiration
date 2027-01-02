@@ -68,6 +68,7 @@ See [`contributing.md`](https://github.com/shsfwork/awesome-inspiration/blob/mai
 ## Saas
 
 - [SaaS landing page](https://saaslandingpage.com/) - SaaS Landing Page showcases the best landing page examples created by top-class SaaS companies.
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory showcasing 90+ white-label SaaS platforms with homepage previews, wholesale pricing, and 5-point leak audits.
 - [Nicelydone](https://nicelydone.club/apps) - <https://nicelydone.club/apps>
 - [SaaS Pages](https://saaspages.xyz/) - Screenshots, tips and tricks to build the best SaaS landing page that actually converts.
 - [SaaS UI design](https://www.saasui.design/) - saasui is a hand-picked collection of saas application designs that exhibit the best in class design.
